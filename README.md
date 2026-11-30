@@ -73,7 +73,6 @@ VPS World：[https://vpsworld.org/](https://vpsworld.org/)
 | 站内服务工单 | ✅ (支持新建工单获取技术支持) |
 | 网页在线客服 | ✅ (全站在线客服支持，iOS 用户可联系客服免费获取外区 Apple ID) |
 | 新客专属 7 折优惠码 | `yjx888` (结账立享 7 折，支持叠加季付/半年付周期折扣) |
-| 推广返佣机制 | 10% 邀请返佣 |
 | 客户端使用说明 | 提供 Windows/macOS/Android 官方专属客户端，iOS 端使用 **Nextin**（专属码 `yjx`），亦兼容 Shadowrocket、Stash |
 
 ## 📩 机场自荐
